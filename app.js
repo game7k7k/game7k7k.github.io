@@ -121,14 +121,8 @@
     });
   }
 
-  function coverURL(id) {
-    var base = window.__asset ? window.__asset() : "";
-    return base + "covers/" + id + ".png";
-  }
-
-  function placeholderURL() {
-    var base = window.__asset ? window.__asset() : "";
-    return base + "covers/placeholder.svg";
+  function coverURL(id, base) {
+    return base + id + ".png";
   }
 
   function makeCover(id) {
@@ -136,10 +130,19 @@
     img.className = "game-cover";
     img.alt = "";
     img.loading = "lazy";
-    img.src = coverURL(id);
+    var cdn = window.__COVER_CDN || "";
+    var raw = window.__COVER_RAW || "";
+    var placeholder = (window.__asset ? window.__asset() : "") + "covers/placeholder.svg";
+    img.src = coverURL(id, cdn || raw || placeholder);
     img.onerror = function () {
-      img.onerror = null;
-      img.src = placeholderURL();
+      var cur = img.src;
+      if (cdn && cur.indexOf(cdn) === 0) {
+        img.src = raw ? coverURL(id, raw) : placeholder;
+      } else if (raw && cur.indexOf(raw) === 0) {
+        img.src = placeholder;
+      } else {
+        img.onerror = null;
+      }
     };
     return img;
   }

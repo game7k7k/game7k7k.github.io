@@ -413,6 +413,13 @@
 
   window.__t = t;
   window.__asset = assetBase;
+  // 封面图走 jsDelivr 锁定版本（immutable 长缓存），不经过 Pages 流量。
+  // 封面有更新时前移 COVER_REF 对应 tag，并同步更新此处版本号。
+  window.__COVER_REF = "v1";
+  window.__COVER_CDN =
+    "https://cdn.jsdelivr.net/gh/game7k7k/game7k7k.github.io@" + window.__COVER_REF + "/covers/";
+  window.__COVER_RAW =
+    "https://raw.githubusercontent.com/game7k7k/game7k7k.github.io/master/covers/";
   window.__resolveLangTarget = resolveLangTarget;
   window.__getLang = function () {
     return lang;

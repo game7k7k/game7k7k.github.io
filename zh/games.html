@@ -86,7 +86,7 @@
     <a href="sitemap.html" data-i18n="nav.sitemap">站点地图</a>
   </footer>
 
-  <script src="../i18n.js?v=20261011-5"></script>
+  <script src="../i18n.js?v=20261130-1"></script>
   <script>
     (function () {
       "use strict";
@@ -135,14 +135,19 @@
           var card = document.createElement("div");
           card.className = "card";
           var assetBase = window.__asset ? window.__asset() : "";
+          var cdnBase = window.__COVER_CDN || "";
+          var rawBase = window.__COVER_RAW || "";
           var cover = document.createElement("img");
           cover.className = "card-cover";
           cover.alt = "";
           cover.loading = "lazy";
-          cover.src = assetBase + "covers/" + g.id + ".png";
+          var placeholder = assetBase + "covers/placeholder.svg";
+          cover.src = (cdnBase || rawBase || placeholder) + g.id + ".png";
           cover.onerror = function () {
-            cover.onerror = null;
-            cover.src = assetBase + "covers/placeholder.svg";
+            var cur = cover.src;
+            if (cdnBase && cur.indexOf(cdnBase) === 0) cover.src = rawBase ? rawBase + g.id + ".png" : placeholder;
+            else if (rawBase && cur.indexOf(rawBase) === 0) cover.src = placeholder;
+            else cover.onerror = null;
           };
           var t = document.createElement("div");
           t.className = "t";

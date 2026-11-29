@@ -121,6 +121,29 @@
     });
   }
 
+  function coverURL(id) {
+    var base = window.__asset ? window.__asset() : "";
+    return base + "covers/" + id + ".png";
+  }
+
+  function placeholderURL() {
+    var base = window.__asset ? window.__asset() : "";
+    return base + "covers/_placeholder.svg";
+  }
+
+  function makeCover(id) {
+    var img = document.createElement("img");
+    img.className = "game-cover";
+    img.alt = "";
+    img.loading = "lazy";
+    img.src = coverURL(id);
+    img.onerror = function () {
+      img.onerror = null;
+      img.src = placeholderURL();
+    };
+    return img;
+  }
+
   function renderList() {
     gameListEl.innerHTML = "";
     var q = query.trim().toLowerCase();
@@ -137,8 +160,12 @@
       var d = document.createElement("div");
       d.className = "d";
       d.textContent = window.__gameDesc ? window.__gameDesc(g) : g.desc || g.file;
-      play.appendChild(t);
-      play.appendChild(d);
+      var meta = document.createElement("div");
+      meta.className = "game-meta";
+      meta.appendChild(t);
+      meta.appendChild(d);
+      play.appendChild(makeCover(g.id));
+      play.appendChild(meta);
       play.addEventListener("click", function () {
         loadGame(g.id);
       });

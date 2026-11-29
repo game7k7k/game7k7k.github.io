@@ -126,12 +126,22 @@
           if (games[i].id === currentId) g = games[i];
         }
         var gd = guides[currentId];
-        if (!g || !gd) {
+        if (!g) {
           titleEl.textContent = window.__t ? window.__t("guide.notfound") : "Guide not found.";
           metaEl.textContent = "";
           bodyEl.innerHTML = "";
           document.title = window.__t ? window.__t("guide.notfound") : "Guide not found.";
           return;
+        }
+        if (!gd) {
+          gd = {
+            genre: "NES 自制游戏",
+            genre_en: "NES Homebrew",
+            sections: [
+              { h: "游戏简介", h_en: "Overview",
+                p: [g.desc || ""], p_en: [g.desc_en || g.desc || ""] }
+            ]
+          };
         }
         var zh = (window.__getLang ? window.__getLang() : "en") === "zh";
         titleEl.textContent = titleOf(g) + " - " + (window.__t ? window.__t("guide.titleSuffix") : "Guide");

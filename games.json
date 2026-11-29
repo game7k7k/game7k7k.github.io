@@ -22,5 +22,653 @@
     "file": "lj65.nes",
     "desc": "俄罗斯方块游戏，jsnes 官方示例自带 ROM",
     "desc_en": "Tetris game, ROM bundled with the official jsnes example"
+  },
+  {
+    "id": "31in1realgame-multicart",
+    "title": "31 In 1 Real Game!",
+    "title_zh": "31 In 1 Real Game!",
+    "file": "31in1realgame-multicart.nes",
+    "desc": "合集卡带：31 款小游戏集合，恶搞致敬山寨多合一卡带。（作者：Mojon Twins）",
+    "desc_en": "Mojon Twins' take on a Chinese multicart: 31 tiny satirical games in one ROM. (by Mojon Twins)"
+  },
+  {
+    "id": "3in12ppak",
+    "title": "3-in-1 2P Pak",
+    "title_zh": "3-in-1 2P Pak",
+    "file": "3in12ppak.nes",
+    "desc": "三款双人对战小游戏合集：井字棋、珠盘解谜与 CL1K，另有可解锁的隐藏游戏。（作者：SlyDog Studios）",
+    "desc_en": "Three 2-player competitive mini-games, plus unlockable bonus and hidden games. (by SlyDog Studios)"
+  },
+  {
+    "id": "ambushed",
+    "title": "Ambushed",
+    "title_zh": "Ambushed",
+    "file": "ambushed.nes",
+    "desc": "街头枪战：你被对面两栋楼里的多名枪手伏击，一路突围反击。（作者：SlyDog Studios）",
+    "desc_en": "Street shooter: ambushed by multiple gunmen from buildings across the road, fight your way out. (by SlyDog Studios)"
+  },
+  {
+    "id": "assimilate",
+    "title": "Assimilate",
+    "title_zh": "Assimilate",
+    "file": "assimilate.nes",
+    "desc": "快节奏动作游戏，另有实体卡带版本。（作者：Nessylum Games）",
+    "desc_en": "Action game, also released on a real cartridge. (by Nessylum Games)"
+  },
+  {
+    "id": "babelblox",
+    "title": "Babel Blox",
+    "title_zh": "Babel Blox",
+    "file": "babelblox.nes",
+    "desc": "扮演上帝，打乱巴别塔建造者的语言，益智解谜阻止高塔建成。（作者：SlyDog Studios）",
+    "desc_en": "Puzzle game at the Tower of Babel: scramble the builders' language to stop the tower. (by SlyDog Studios)"
+  },
+  {
+    "id": "blackboxchallenge",
+    "title": "Black Box Challenge",
+    "title_zh": "Black Box Challenge",
+    "file": "blackboxchallenge.nes",
+    "desc": "寻宝冒险：逛完跳蚤市场后，出发收集全部 NES 游戏。（作者：SlyDog Studios）",
+    "desc_en": "Adventure quest to collect every NES game you can find after a flea-market visit. (by SlyDog Studios)"
+  },
+  {
+    "id": "blaster",
+    "title": "Big City Sliding Blaster",
+    "title_zh": "Big City Sliding Blaster",
+    "file": "blaster.nes",
+    "desc": "两分钟限时清版射击，在时间耗尽前争取最高分数。（作者：NovaSquirrel）",
+    "desc_en": "Two-minute SHMUP: score as many points as you can before time runs out. (by NovaSquirrel)"
+  },
+  {
+    "id": "bombarray",
+    "title": "Bomb Array",
+    "title_zh": "Bomb Array",
+    "file": "bombarray.nes",
+    "desc": "驾驶飞机投弹，清扫藏有忍者恐怖分子的建筑。（作者：SlyDog Studios）",
+    "desc_en": "Aerial bombing game: level buildings harboring ninja terrorists with your plane. (by SlyDog Studios)"
+  },
+  {
+    "id": "bootee",
+    "title": "Bootèe",
+    "title_zh": "Bootèe",
+    "file": "bootee.nes",
+    "desc": "平台动作：Cheril 踏上寻找三颗传说之力之星的旅程。（作者：Mojon Twins）",
+    "desc_en": "Platformer: Cheril quests for the three legendary Stars of Power. (by Mojon Twins)"
+  },
+  {
+    "id": "bronyblaster",
+    "title": "Brony Blaster",
+    "title_zh": "Brony Blaster",
+    "file": "bronyblaster.nes",
+    "desc": "恶搞平台/Boss 战：解放被狂热粉丝占领的建筑（玩笑作品）。（作者：FG Software）",
+    "desc_en": "Joke platformer and boss rush: free buildings taken over by rioting fans. (by FG Software)"
+  },
+  {
+    "id": "cheril-the-goddess",
+    "title": "Cheril the Goddess",
+    "title_zh": "Cheril the Goddess",
+    "file": "cheril-the-goddess.nes",
+    "desc": "平台冒险：在石头、剪刀、布三座神庙寻得徽章，开启石门夺取头骨。（作者：Mojon Twins）",
+    "desc_en": "Adventure: clear the Stone, Paper and Scissors temple gates to claim the Skull of Podewwwr. (by Mojon Twins)"
+  },
+  {
+    "id": "cl1k",
+    "title": "CL1K",
+    "title_zh": "CL1K",
+    "file": "cl1k.nes",
+    "desc": "1K 体量小品：操控 Clik 移动并吃掉病毒。（作者：SlyDog Studios）",
+    "desc_en": "1K-size mini game: move Clik around and grab the viruses. (by SlyDog Studios)"
+  },
+  {
+    "id": "dabg",
+    "title": "Double Action Blaster Guys",
+    "title_zh": "Double Action Blaster Guys",
+    "file": "dabg.nes",
+    "desc": "双枪横版动作，2011 年作品 Forehead Block Guy 的完全重写续作。（作者：NovaSquirrel）",
+    "desc_en": "Twin-stick style action sequel, rewritten from the 2011 homebrew Forehead Block Guy. (by NovaSquirrel)"
+  },
+  {
+    "id": "debrisdodger",
+    "title": "Debris Dodger",
+    "title_zh": "Debris Dodger",
+    "file": "debrisdodger.nes",
+    "desc": "穿越大气层各层，引导卫星发射器躲开轨道碎片。（作者：SlyDog Studios）",
+    "desc_en": "Pilot your satellite launcher through atmospheric layers, dodging orbiting debris. (by SlyDog Studios)"
+  },
+  {
+    "id": "driar",
+    "title": "Driar",
+    "title_zh": "Driar",
+    "file": "driar.nes",
+    "desc": "收集每关星星前进，共 38 关，画面左右贯通可绕边行走。（作者：Adolfsson & Eriksson）",
+    "desc_en": "Collect every star per level; 38 stages with wrap-around screen edges. (by Adolfsson & Eriksson)"
+  },
+  {
+    "id": "falling",
+    "title": "Falling",
+    "title_zh": "Falling",
+    "file": "falling.nes",
+    "desc": "用 6502 汇编编写的简易 NES 游戏，作者首个完整作品。（作者：Tragicmuffin）",
+    "desc_en": "Simple NES game written in 6502 assembly; the author's first full project. (by Tragicmuffin)"
+  },
+  {
+    "id": "fff",
+    "title": "F-FF",
+    "title_zh": "F-FF",
+    "file": "fff.nes",
+    "desc": "基础赛车游戏，菜单按 Select 可进入双人分屏。（作者：Pubby）",
+    "desc_en": "Basic racing game; press Select on the menu for 2-player split screen. (by Pubby)"
+  },
+  {
+    "id": "filthykitchen",
+    "title": "Filthy Kitchen",
+    "title_zh": "Filthy Kitchen",
+    "file": "filthykitchen.nes",
+    "desc": "动作平台：打扫脏乱的厨房，挥拍击打、跳跃移动。（作者：Dustmop）",
+    "desc_en": "Action platformer: clean up the filthy kitchen; B swings the swatter, A jumps. (by Dustmop)"
+  },
+  {
+    "id": "flappybird",
+    "title": "Flappy Bird",
+    "title_zh": "Flappy Bird",
+    "file": "flappybird.nes",
+    "desc": "单按钮 Flappy Bird 克隆，穿越水管不碰撞，难度很高。（作者：Nioreh）",
+    "desc_en": "One-button Flappy Bird clone: fly through the pipes without hitting them. (by Nioreh)"
+  },
+  {
+    "id": "flappyblock",
+    "title": "Flappy Block",
+    "title_zh": "Flappy Block",
+    "file": "flappyblock.nes",
+    "desc": "方块风格的 Flappy Bird 克隆。（作者：SlyDog Studios）",
+    "desc_en": "The team's own blocky take on the Flappy Bird formula. (by SlyDog Studios)"
+  },
+  {
+    "id": "flappyjack",
+    "title": "Flappy Jack",
+    "title_zh": "Flappy Jack",
+    "file": "flappyjack.nes",
+    "desc": "在 Flappy 餐厅接住抛来的煎饼，争取高分。（作者：Dougeff）",
+    "desc_en": "Catch all the pancakes thrown at you at Flappy's Diner for a high score. (by Dougeff)"
+  },
+  {
+    "id": "forpoints",
+    "title": "For Points",
+    "title_zh": "For Points",
+    "file": "forpoints.nes",
+    "desc": "帮小鸡过马路得分，小心别被车撞到。（作者：SlyDog Studios）",
+    "desc_en": "Guide the chicken across the road for points without getting hit by cars. (by SlyDog Studios)"
+  },
+  {
+    "id": "gsm",
+    "title": "GSM",
+    "title_zh": "GSM",
+    "file": "gsm.nes",
+    "desc": "潜艇战：操控远程火箭 Magellan 穿过海藻，追击敌方潜艇。（作者：SlyDog Studios）",
+    "desc_en": "Submarine game: guide the remote rocket Magellan through seaweed to hit the enemy sub. (by SlyDog Studios)"
+  },
+  {
+    "id": "indivisibleonnes",
+    "title": "Indivisible on NES",
+    "title_zh": "Indivisible on NES",
+    "file": "indivisibleonnes.nes",
+    "desc": "《Indivisible》的 NES 同人移植版。（作者：KasumiDirect）",
+    "desc_en": "NES demake and fan port of Indivisible. (by KasumiDirect)"
+  },
+  {
+    "id": "invaders",
+    "title": "Invaders Must Die!",
+    "title_zh": "Invaders Must Die!",
+    "file": "invaders.nes",
+    "desc": "太空侵略者风格的清版射击游戏。（作者：Sebastian Mihai）",
+    "desc_en": "Space Invaders-style homebrew shooter. (by Sebastian Mihai)"
+  },
+  {
+    "id": "jetpaco",
+    "title": "Jet Paco - Space Agent!",
+    "title_zh": "Jet Paco - Space Agent!",
+    "file": "jetpaco.nes",
+    "desc": "太空特工 Paco 收集用于给飞船供能的能量水晶。（作者：Mojon Twins）",
+    "desc_en": "Space agent Paco gathers energonia crystals used to fuel spacecrafts. (by Mojon Twins)"
+  },
+  {
+    "id": "kyff",
+    "title": "K.Y.F.F.",
+    "title_zh": "K.Y.F.F.",
+    "file": "kyff.nes",
+    "desc": "四人乱斗清版对战，经典格斗风格的大逃杀。（作者：SlyDog Studios）",
+    "desc_en": "4-player beat-'em-up battle royale in classic versus style. (by SlyDog Studios)"
+  },
+  {
+    "id": "lala",
+    "title": "Lala The Magical",
+    "title_zh": "Lala The Magical",
+    "file": "lala.nes",
+    "desc": "制作精良的平台动作游戏，在古代遗迹中冒险。（作者：Mojon Twins）",
+    "desc_en": "Polished platformer adventure set in ancient ruins. (by Mojon Twins)"
+  },
+  {
+    "id": "lightshields",
+    "title": "LightShields",
+    "title_zh": "LightShields",
+    "file": "lightshields.nes",
+    "desc": "2017 年 NesDev 竞赛作品，双人太空射击。（作者：Zutano Games）",
+    "desc_en": "Space-themed 2-player shooter submitted to the 2017 NesDev Coding Competition. (by Zutano Games)"
+  },
+  {
+    "id": "lunarlimit",
+    "title": "Lunar Limit",
+    "title_zh": "Lunar Limit",
+    "file": "lunarlimit.nes",
+    "desc": "80 年代街机风格射击，操控迷你地球迎击来敌。（作者：Pubby）",
+    "desc_en": "Early-80s arcade shooter: control a miniature Earth and fend off enemies. (by Pubby)"
+  },
+  {
+    "id": "madwizard",
+    "title": "Mad Wizard: A Candelabra Chronicle",
+    "title_zh": "Mad Wizard: A Candelabra Chronicle",
+    "file": "madwizard.nes",
+    "desc": "巫师 Hekl 夺回故乡：掌握悬浮术、寻找法术并升级武器。（作者：SlyDog Studios）",
+    "desc_en": "Wizard Hekl levitates, learns spells and upgrades weapons to free his homeland from Amondus. (by SlyDog Studios)"
+  },
+  {
+    "id": "mashymashy",
+    "title": "MashyMashy",
+    "title_zh": "MashyMashy",
+    "file": "mashymashy.nes",
+    "desc": "按键连打速度测试工具兼小游戏，统计每秒按压次数。（作者：Mitch3b）",
+    "desc_en": "Mash-speed tester: measure how many A/B/Start/Select presses per second you can land. (by Mitch3b)"
+  },
+  {
+    "id": "megamountain",
+    "title": "Mega Mountain",
+    "title_zh": "Mega Mountain",
+    "file": "megamountain.nes",
+    "desc": "平台闯关：好友被掳上巨山山顶，攀登营救。（作者：AdrianMakesGames, Damian Yerrick）",
+    "desc_en": "NES port of Mega Mountain: climb the giant mountain to rescue your kidnapped friend. (by AdrianMakesGames, Damian Yerrick)"
+  },
+  {
+    "id": "memory",
+    "title": "Memory",
+    "title_zh": "Memory",
+    "file": "memory.nes",
+    "desc": "翻牌配对记忆游戏，把所有卡牌配对即可获胜。（作者：SlyDog Studios）",
+    "desc_en": "Card-matching memory game; flip cards and pair them all to win. (by SlyDog Studios)"
+  },
+  {
+    "id": "mguard",
+    "title": "Meteor Guard",
+    "title_zh": "Meteor Guard",
+    "file": "mguard.nes",
+    "desc": "太空射击：击落飞过的陨石，漏过五颗即败，击落 99 颗获胜。（作者：SlyDog Studios）",
+    "desc_en": "Space shooter: destroy meteors before they pass you; lose after five pass, win at 99. (by SlyDog Studios)"
+  },
+  {
+    "id": "mguard2",
+    "title": "Meteor Guard 2",
+    "title_zh": "Meteor Guard 2",
+    "file": "mguard2.nes",
+    "desc": "Meteor Guard 续作：穿越小行星带继续爆破陨石。（作者：SlyDog Studios）",
+    "desc_en": "Sequel: Matthew Campkill blasts his way through an asteroid belt on the way home. (by SlyDog Studios)"
+  },
+  {
+    "id": "midnightjogger",
+    "title": "Midnight Jogger",
+    "title_zh": "Midnight Jogger",
+    "file": "midnightjogger.nes",
+    "desc": "第一人称夜跑模拟，小心路面上的坑洼。（作者：SlyDog Studios）",
+    "desc_en": "First-person night jogging simulator; watch out for the potholes. (by SlyDog Studios)"
+  },
+  {
+    "id": "miedow",
+    "title": "Miedow (Cheril's Nightmares)",
+    "title_zh": "Miedow (Cheril's Nightmares)",
+    "file": "miedow.nes",
+    "desc": "剧情向：Cheril 在神社入睡，梦中受命寻找自己的女儿们。（作者：Mojon Twins）",
+    "desc_en": "Story game: Cheril falls asleep in a shrine and must find her daughters in her dreams. (by Mojon Twins)"
+  },
+  {
+    "id": "mineshaft",
+    "title": "Mineshaft",
+    "title_zh": "Mineshaft",
+    "file": "mineshaft.nes",
+    "desc": "缓慢下降矿井，急着冲到底会死，简约却上瘾。（作者：Nioreh）",
+    "desc_en": "Descend the mineshaft slowly; rushing to the bottom kills you. Simple and addictive. (by Nioreh)"
+  },
+  {
+    "id": "mouser2",
+    "title": "Mouser II",
+    "title_zh": "Mouser II",
+    "file": "mouser2.nes",
+    "desc": "小老鼠四处收集奶酪，小心不要碰到障碍物。（作者：Tony Young）",
+    "desc_en": "Mouse runs around collecting cheese; avoid all obstacles. (by Tony Young)"
+  },
+  {
+    "id": "nesertbus",
+    "title": "NesertBus",
+    "title_zh": "NesertBus",
+    "file": "nesertbus.nes",
+    "desc": "Desert Bus 的 NES 降级版：沿略带右偏的直路无尽行驶。（作者：Redslash12）",
+    "desc_en": "NES demake of Desert Bus: sidescrolling drive along an endless straight road that drifts right. (by Redslash12)"
+  },
+  {
+    "id": "ninjamuncher",
+    "title": "Ninja Muncher",
+    "title_zh": "Ninja Muncher",
+    "file": "ninjamuncher.nes",
+    "desc": "改编自 4K 作品 Munchie Attack，吞食来袭的忍者头并躲避飞镖。（作者：SlyDog Studios）",
+    "desc_en": "Based on 4K homebrew Munchie Attack: eat attacking ninja heads, dodge thrown stars. (by SlyDog Studios)"
+  },
+  {
+    "id": "nintencattheparody",
+    "title": "Nintencat: The Parody",
+    "title_zh": "Nintencat: The Parody",
+    "file": "nintencattheparody.nes",
+    "desc": "虚拟宠物猫恶搞养成游戏。（作者：SlyDog Studios）",
+    "desc_en": "Virtual pet cat parody for the NES. (by SlyDog Studios)"
+  },
+  {
+    "id": "nomolos",
+    "title": "Nomolos: Storming the Catsle",
+    "title_zh": "Nomolos: Storming the Catsle",
+    "file": "nomolos.nes",
+    "desc": "2012 年经典 homebrew 复刻，复古风格动作冒险。（作者：Gradual Games）",
+    "desc_en": "Gradual Games' revived debut: retro action-adventure inspired by classic NES titles. (by Gradual Games)"
+  },
+  {
+    "id": "nopoints",
+    "title": "No Points",
+    "title_zh": "No Points",
+    "file": "nopoints.nes",
+    "desc": "For Points 的反向视角：司机开局 99 分，目标是一分不拿。（作者：SlyDog Studios）",
+    "desc_en": "Reverse of For Points: as the driver, start at 99 points and try to score none. (by SlyDog Studios)"
+  },
+  {
+    "id": "novathesquirrel",
+    "title": "Nova the Squirrel",
+    "title_zh": "Nova the Squirrel",
+    "file": "novathesquirrel.nes",
+    "desc": "卡比式能力复制平台游戏：5 个世界 33 关、7 个 Boss、10 种可复制能力。（作者：NovaSquirrel）",
+    "desc_en": "Platformer with Kirby-style ability copying: 33 levels across 5 worlds, 7 bosses, 10 copyable powers. (by NovaSquirrel)"
+  },
+  {
+    "id": "obstacletrek",
+    "title": "Obstacle Trek",
+    "title_zh": "Obstacle Trek",
+    "file": "obstacletrek.nes",
+    "desc": "跑、跳、滑躲避障碍的反应游戏。（作者：SlyDog Studios）",
+    "desc_en": "Dodge obstacles by running, jumping and sliding; A jumps, down slides. (by SlyDog Studios)"
+  },
+  {
+    "id": "owlia",
+    "title": "The Legends of Owlia",
+    "title_zh": "The Legends of Owlia",
+    "file": "owlia.nes",
+    "desc": "动作冒险，灵感来自 StarTropics、Crystalis 与塞尔达传说。（作者：Gradual Games）",
+    "desc_en": "Action-adventure inspired by StarTropics, Crystalis and The Legend of Zelda. (by Gradual Games)"
+  },
+  {
+    "id": "pegs",
+    "title": "Pegs",
+    "title_zh": "Pegs",
+    "file": "pegs.nes",
+    "desc": "三角钉板益智解谜游戏，附汇编源码。（作者：SlyDog Studios）",
+    "desc_en": "Triangular peg-board puzzle game with assembler source included. (by SlyDog Studios)"
+  },
+  {
+    "id": "pong1k",
+    "title": "Pong 1K",
+    "title_zh": "Pong 1K",
+    "file": "pong1k.nes",
+    "desc": "1K 体积的迷你乒乓。（作者：SlyDog Studios）",
+    "desc_en": "Tiny 1K homebrew version of Pong. (by SlyDog Studios)"
+  },
+  {
+    "id": "pong1k2p",
+    "title": "Pong 1K 2P",
+    "title_zh": "Pong 1K 2P",
+    "file": "pong1k2p.nes",
+    "desc": "双人对战乒乓，极简实现，需要一位朋友同玩。（作者：SlyDog Studios）",
+    "desc_en": "Very basic 2-player-only Pong; grab a friend and play. (by SlyDog Studios)"
+  },
+  {
+    "id": "ralph4",
+    "title": "Ralph 4",
+    "title_zh": "Ralph 4",
+    "file": "ralph4.nes",
+    "desc": "俯视角：蓝衣矮人 Ralph 闯过恶熊巢穴的 20 层。（作者：Pubby）",
+    "desc_en": "Top-down: guide Ralph the dwarf through 20 floors of the Evil Bear Lair. (by Pubby)"
+  },
+  {
+    "id": "rhde",
+    "title": "RHDE: Furniture Fight",
+    "title_zh": "RHDE: Furniture Fight",
+    "file": "rhde.nes",
+    "desc": "邻里失和升级为模型火箭与家具互投大战。（作者：Damian Yerrick）",
+    "desc_en": "Neighborhood rivalry escalates into model rockets and furniture-throwing warfare. (by Damian Yerrick)"
+  },
+  {
+    "id": "riseofamondus",
+    "title": "Rise of Amondus",
+    "title_zh": "Rise of Amondus",
+    "file": "riseofamondus.nes",
+    "desc": "Amondus 强征哥布林，Prim 大陆危机的前传剧情。（作者：SlyDog Studios）",
+    "desc_en": "Prequel: Amondus plots to subjugate the goblins of the land of Prim. (by SlyDog Studios)"
+  },
+  {
+    "id": "roboninjaclimb",
+    "title": "Robo-Ninja Climb",
+    "title_zh": "Robo-Ninja Climb",
+    "file": "roboninjaclimb.nes",
+    "desc": "2017 年 NesDev 竞赛参赛作品，操控机械忍者攀爬闯关。（作者：Nathan Tolbert）",
+    "desc_en": "Entry to the 2017 NesDev competition: climb your way up as a robo-ninja. (by Nathan Tolbert)"
+  },
+  {
+    "id": "robotfindskitten",
+    "title": "RobotFindsKitten",
+    "title_zh": "RobotFindsKitten",
+    "file": "robotfindskitten.nes",
+    "desc": "经典禅意模拟：机器人在杂物堆中寻找小猫。（作者：Damian Yerrick）",
+    "desc_en": "Zen simulation ported from the 1997 game jam classic: robot searches the junk for the kitten. (by Damian Yerrick)"
+  },
+  {
+    "id": "roulette",
+    "title": "Russian Roulette",
+    "title_zh": "Russian Roulette",
+    "file": "roulette.nes",
+    "desc": "俄罗斯轮盘模拟游戏，支持光线枪游玩。（作者：Damian Yerrick）",
+    "desc_en": "Homebrew Russian Roulette simulator; a Zapper light gun can be used. (by Damian Yerrick)"
+  },
+  {
+    "id": "rpsls",
+    "title": "Rock Paper Scissors Lizard Sbock",
+    "title_zh": "Rock Paper Scissors Lizard Sbock",
+    "file": "rpsls.nes",
+    "desc": "加入蜥蜴和 Spock 的升级版石头剪刀布，节奏更快更难预测。（作者：Dougeff）",
+    "desc_en": "Rock-Paper-Scissors with Lizard and Spock added; faster and less predictable. (by Dougeff)"
+  },
+  {
+    "id": "sgthelmet",
+    "title": "Sgt. Helmet - Training Day",
+    "title_zh": "Sgt. Helmet - Training Day",
+    "file": "sgthelmet.nes",
+    "desc": "动作平台，移植自 ZX Spectrum 同名作品。（作者：Mojon Twins）",
+    "desc_en": "Action platformer by the Mojon Twins, ported from the ZX Spectrum original. (by Mojon Twins)"
+  },
+  {
+    "id": "simonesays",
+    "title": "Simone Says",
+    "title_zh": "Simone Says",
+    "file": "simonesays.nes",
+    "desc": "西蒙说记忆反应游戏，重复方向键序列。（作者：SlyDog Studios）",
+    "desc_en": "Simon Says memory reaction game; repeat the d-pad sequence. (by SlyDog Studios)"
+  },
+  {
+    "id": "sir-ababol-remastered",
+    "title": "Sir Ababol Remastered",
+    "title_zh": "Sir Ababol Remastered",
+    "file": "sir-ababol-remastered.nes",
+    "desc": "十字军爵士 Ababol 穿越草原的重制版平台动作。（作者：Mojon Twins）",
+    "desc_en": "Remastered platformer: crusader Sir Ababol crosses the green prairies. (by Mojon Twins)"
+  },
+  {
+    "id": "snailmaze",
+    "title": "Snail Maze",
+    "title_zh": "Snail Maze",
+    "file": "snailmaze.nes",
+    "desc": "引导蜗牛穿越 12 个复杂迷宫完成游戏。（作者：SlyDog Studios）",
+    "desc_en": "Guide the snail through 12 complex mazes to finish the game. (by SlyDog Studios)"
+  },
+  {
+    "id": "spaceymcracey",
+    "title": "Spacey McRacey",
+    "title_zh": "Spacey McRacey",
+    "file": "spaceymcracey.nes",
+    "desc": "最多四人派对飞行竞速：领先得分，赢下三局即获胜。（作者：Nathan Tolbert）",
+    "desc_en": "Up-to-4-player party racer: stay in the lead for points; win 3 rounds to take the game. (by Nathan Tolbert)"
+  },
+  {
+    "id": "starevil",
+    "title": "Star Evil",
+    "title_zh": "Star Evil",
+    "file": "starevil.nes",
+    "desc": "A52 游戏的重制版，节奏更快、瑕疵更少，保留原作趣味。（作者：Pubby）",
+    "desc_en": "Remake of the A52 game: faster paced and less glitchy, keeping the original charm. (by Pubby)"
+  },
+  {
+    "id": "superpakpak",
+    "title": "Super PakPak",
+    "title_zh": "Super PakPak",
+    "file": "superpakpak.nes",
+    "desc": "2–4 人 Spacewar!/Thrust 重力风格对战游戏。（作者：AOH Games）",
+    "desc_en": "2–4 player Spacewar!/Thrust-style gravity combat; hold A at the menu to start. (by AOH Games)"
+  },
+  {
+    "id": "super-tilt-bro",
+    "title": "Super Tilt Bro.",
+    "title_zh": "Super Tilt Bro.",
+    "file": "super-tilt-bro.nes",
+    "desc": "任天堂明星大乱斗风格的 NES 对战平台格斗。（作者：Sylvain Gadrat）",
+    "desc_en": "NES homebrew inspired by Super Smash Bros., bringing versus platform fighting to the 8-bit console. (by Sylvain Gadrat)"
+  },
+  {
+    "id": "superuwol",
+    "title": "Super Uwol",
+    "title_zh": "Super Uwol",
+    "file": "superuwol.nes",
+    "desc": "单人/双人合作/对战三种模式，闯过风暴宫殿找回被抢的钱。（作者：Mojon Twins）",
+    "desc_en": "1P, 2P co-op and versus modes: Uwol and Meemaid escape the labyrinth to recover the stolen fortune. (by Mojon Twins)"
+  },
+  {
+    "id": "thatswhack",
+    "title": "That's Whack!",
+    "title_zh": "That's Whack!",
+    "file": "thatswhack.nes",
+    "desc": "打地鼠玩法：靶子从哪个方向的管道探出，就朝哪边敲下。（作者：SlyDog Studios）",
+    "desc_en": "Whack-a-mole: hit the dummy in the direction it pops out from the pipes. (by SlyDog Studios)"
+  },
+  {
+    "id": "theinvasion",
+    "title": "The Invasion",
+    "title_zh": "The Invasion",
+    "file": "theinvasion.nes",
+    "desc": "守住武器，阻止外星人逼近，被碰到即游戏结束。（作者：SlyDog Studios）",
+    "desc_en": "Stop space aliens from reaching your weapon; one slip and the game is over. (by SlyDog Studios)"
+  },
+  {
+    "id": "themadwizard",
+    "title": "The Mad Wizard: A Candelabra Chronicle",
+    "title_zh": "The Mad Wizard: A Candelabra Chronicle",
+    "file": "themadwizard.nes",
+    "desc": "蜡烛巫师系列开篇完整版：巫师 Hekl 从召唤师 Amondus 手中夺回故乡 Prim。（作者：SlyDog Studios）",
+    "desc_en": "Full release of the Candelabra series opener: free Prim from the summoner Amondus. (by SlyDog Studios)"
+  },
+  {
+    "id": "theonewiththewalls",
+    "title": "The One with the Walls",
+    "title_zh": "The One with the Walls",
+    "file": "theonewiththewalls.nes",
+    "desc": "留下墙体轨迹的双人对战小游戏。（作者：SlyDog Studios）",
+    "desc_en": "Versus game: leave a wall trail behind you and outmaneuver the other player. (by SlyDog Studios)"
+  },
+  {
+    "id": "thewit",
+    "title": "The Wit.nes",
+    "title_zh": "The Wit.nes",
+    "file": "thewit.nes",
+    "desc": "《The Witness》NES 致敬降级版：在神秘岛屿上解开谜题面板。（作者：Dustmop）",
+    "desc_en": "Demake and tribute to The Witness: explore a mysterious island and solve puzzle panels. (by Dustmop)"
+  },
+  {
+    "id": "thwaite",
+    "title": "Thwaite",
+    "title_zh": "Thwaite",
+    "file": "thwaite.nes",
+    "desc": "模拟防空导弹：七个夜晚保卫小镇的十座房屋，拦截导弹、气球与 MIRV。（作者：Damian Yerrick）",
+    "desc_en": "ABM defense shooter: defend the town's ten houses across seven nights against ICBMs, balloons and MIRVs. (by Damian Yerrick)"
+  },
+  {
+    "id": "tictactwop",
+    "title": "Tic-Tac-Two-P",
+    "title_zh": "Tic-Tac-Two-P",
+    "file": "tictactwop.nes",
+    "desc": "双人井字棋，输家的棋子会变灰。（作者：SlyDog Studios）",
+    "desc_en": "Two-player tic-tac-toe; the loser's Xs and Os gray out after the match. (by SlyDog Studios)"
+  },
+  {
+    "id": "tictacxo",
+    "title": "Tic Tac XO",
+    "title_zh": "Tic Tac XO",
+    "file": "tictacxo.nes",
+    "desc": "附带道具和强化机制的井字棋。（作者：SlyDog Studios）",
+    "desc_en": "Tic-tac-toe for NES with extras and power-ups. (by SlyDog Studios)"
+  },
+  {
+    "id": "tigerjenny",
+    "title": "Tiger Jenny",
+    "title_zh": "Tiger Jenny",
+    "file": "tigerjenny.nes",
+    "desc": "《Ittle Dew》世界观前传，动作冒险，故事发生在千年之前。（作者：Ludosity）",
+    "desc_en": "Action adventure set in the Ittle Dew universe, a thousand years before that game. (by Ludosity)"
+  },
+  {
+    "id": "twindragons",
+    "title": "Twin Dragons",
+    "title_zh": "Twin Dragons",
+    "file": "twindragons.nes",
+    "desc": "动作冒险：臭名昭著的 Cater Killar 绑架了某人，展开营救。（作者：Antoine Gohin）",
+    "desc_en": "Action adventure: the infamous Cater Killar has kidnapped someone; go rescue them. (by Antoine Gohin)"
+  },
+  {
+    "id": "vigilanteninja",
+    "title": "Vigilante Ninja",
+    "title_zh": "Vigilante Ninja",
+    "file": "vigilanteninja.nes",
+    "desc": "动作平台跳跃：出拳、投掷手里剑，4 关 4 个 Boss，躲子弹与尖刺。（作者：Dougeff）",
+    "desc_en": "2015 action platformer: jump, punch, throw stars; 4 stages and 4 bosses, dodge bullets and spikes. (by Dougeff)"
+  },
+  {
+    "id": "viruscleaner",
+    "title": "Virus Cleaner",
+    "title_zh": "Virus Cleaner",
+    "file": "viruscleaner.nes",
+    "desc": "NES 清洁套件恶搞作品，一本正经地清理虚拟病毒。（作者：SlyDog Studios）",
+    "desc_en": "Spoof of the NES Cleaning Kit: a tongue-in-cheek virus-cleaner game. (by SlyDog Studios)"
+  },
+  {
+    "id": "wo-xiang-niao-niao",
+    "title": "Wo Xiang Niao Niao",
+    "title_zh": "Wo Xiang Niao Niao",
+    "file": "wo-xiang-niao-niao.nes",
+    "desc": "Mojon Twins 出品的 NES 小品游戏。（作者：Mojon Twins）",
+    "desc_en": "NES mini game by the Mojon Twins. (by Mojon Twins)"
+  },
+  {
+    "id": "yun",
+    "title": "Yun",
+    "title_zh": "Yun",
+    "file": "yun.nes",
+    "desc": "Mojon Twins 出品的 NES 平台冒险游戏。（作者：Mojon Twins）",
+    "desc_en": "NES platform adventure by the Mojon Twins. (by Mojon Twins)"
   }
 ]

@@ -128,7 +128,7 @@
 
   function placeholderURL() {
     var base = window.__asset ? window.__asset() : "";
-    return base + "covers/_placeholder.svg";
+    return base + "covers/placeholder.svg";
   }
 
   function makeCover(id) {

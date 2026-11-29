@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title data-i18n="meta.title">红白机在线玩 - 经典FC NES游戏大全 | game7k7k</title>
   <meta name="description" content="免费红白机在线玩：在浏览器里重温小霸王经典FC游戏，即开即玩 NES Online Games，无需下载，支持改键、手柄与触屏，并附原创游戏攻略。" />
-  <link rel="stylesheet" href="../style.css?v=20261011-2" />
+  <link rel="stylesheet" href="../style.css?v=20261129-1" />
   <meta name="theme-color" content="#0f1115" />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <meta property="og:site_name" content="game7k7k NES Emulator" />
@@ -40,8 +40,12 @@
   </header>
 
   <main>
-    <aside class="panel">
-      <h2 data-i18n="games.title">游戏列表</h2>
+    <aside class="panel sidebar">
+      <div class="sidebar-head">
+        <h2 data-i18n="games.title">游戏列表</h2>
+        <span id="list-count" class="list-count"></span>
+      </div>
+      <input id="game-search" type="search" class="game-search" data-i18n-ph="lib.searchPh" placeholder="搜索游戏…" />
       <div id="game-list"></div>
       <a class="more-games" href="games.html" data-i18n="more.games">更多游戏 →</a>
       <h2 style="margin-top:14px" data-i18n="local.title">本地 ROM</h2>
@@ -131,6 +135,6 @@
   <!-- jsnes 官方构建（CDN）。也可自行 npm run build 后改用本地 dist/jsnes.min.js -->
   <script src="https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js"></script>
   <script src="../i18n.js?v=20261011-5"></script>
-  <script src="../app.js?v=20261012"></script>
+  <script src="../app.js?v=20261129-1"></script>
 </body>
 </html>

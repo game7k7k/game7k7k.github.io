@@ -6,6 +6,9 @@
   "use strict";
 
   var gameListEl = document.getElementById("game-list");
+  var searchEl = document.getElementById("game-search");
+  var countEl = document.getElementById("list-count");
+  var query = "";
   var statusEl = document.getElementById("status");
   var progressEl = document.getElementById("progress");
   var progressBarEl = document.getElementById("progress-bar");
@@ -112,9 +115,17 @@
     return g.title;
   }
 
+  function matchGame(g, q) {
+    return [g.title, g.title_zh, g.desc, g.desc_en, g.file].some(function (f) {
+      return (f || "").toLowerCase().indexOf(q) >= 0;
+    });
+  }
+
   function renderList() {
     gameListEl.innerHTML = "";
-    games.forEach(function (g) {
+    var q = query.trim().toLowerCase();
+    var visible = games.filter(function (g) { return !q || matchGame(g, q); });
+    visible.forEach(function (g) {
       var b = document.createElement("div");
       b.className = "game-item" + (g.id === currentGameId ? " active" : "");
       b.dataset.id = g.id;
@@ -139,7 +150,15 @@
       b.appendChild(gl);
       gameListEl.appendChild(b);
     });
+    if (countEl) countEl.textContent = visible.length + " / " + games.length;
     injectGameListLD();
+  }
+
+  if (searchEl) {
+    searchEl.addEventListener("input", function () {
+      query = searchEl.value;
+      renderList();
+    });
   }
 
   function setLDJSON(id, data) {

@@ -7,6 +7,13 @@
   <meta name="description" content="经典FC NES游戏大全：浏览免费红白机 / 小霸王经典游戏，在线玩 NES Online Games。每款游戏都附带原创攻略（含操作与技巧）。" />
   <link rel="stylesheet" href="../style.css?v=20261129-2" />
   <meta name="theme-color" content="#0f1115" />
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TRNZ2VXP');</script>
+  <!-- End Google Tag Manager -->
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <meta property="og:site_name" content="game7k7k NES Emulator" />
   <meta property="og:locale" content="zh_CN" />
@@ -50,6 +57,10 @@
   </style>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TRNZ2VXP"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <header>
     <a href="index.html" class="brand"><h1 data-i18n="lib.h1">经典FC NES游戏大全 - 免费在线玩</h1></a>
     <p data-i18n="lib.sub">点击「开始游玩」跳回模拟器自动加载。</p>
@@ -86,7 +97,7 @@
     <a href="sitemap.html" data-i18n="nav.sitemap">站点地图</a>
   </footer>
 
-  <script src="../i18n.js?v=20261130-1"></script>
+  <script src="../i18n.js?v=20261130-2"></script>
   <script>
     (function () {
       "use strict";
@@ -95,6 +106,15 @@
       var searchEl = document.getElementById("search");
       var countEl = document.getElementById("count");
       var games = [];
+      var shownCount = 0;
+      function trackEvent(name, params) {
+        try {
+          window.dataLayer = window.dataLayer || [];
+          var p = { event: name };
+          if (params) Object.keys(params).forEach(function (k) { if (params[k] != null) p[k] = params[k]; });
+          window.dataLayer.push(p);
+        } catch (e) { /* noop */ }
+      }
       function setLDJSON(id, data) {
         try {
           var old = document.getElementById(id);
@@ -167,6 +187,7 @@
           var gdb = document.createElement("button");
           gdb.textContent = window.__t ? window.__t("guide.link") : "Guide";
           gdb.addEventListener("click", function () {
+            trackEvent("guide_click", { game_id: g.id, page: "library" });
             window.location.href = "guide.html" + pageParams(g.id);
           });
           var row = document.createElement("div");
@@ -180,6 +201,7 @@
           card.appendChild(row);
           grid.appendChild(card);
         });
+        shownCount = shown;
         var total = window.__t ? window.__t("lib.total", { n: games.length }) : games.length + " games";
         var matched = kw && window.__t ? window.__t("lib.matched", { n: shown }) : "";
         countEl.textContent = total + matched;
@@ -206,7 +228,16 @@
         else statusEl.textContent = "";
       }
 
-      searchEl.addEventListener("input", render);
+      var searchTimer = null;
+      searchEl.addEventListener("input", function () {
+        render();
+        var kw = (searchEl.value || "").trim();
+        if (searchTimer) clearTimeout(searchTimer);
+        if (!kw) return;
+        searchTimer = setTimeout(function () {
+          trackEvent("game_search", { result_count: shownCount, query_length: kw.length, page: "library" });
+        }, 400);
+      });
 
       fetch((window.__asset ? window.__asset() : "") + "games.json", { cache: "no-store" })
         .then(function (r) {

@@ -35,6 +35,35 @@
   var muted = false;
   var audioCtxState = null;
 
+  // ---- 分析埋点：经 GTM dataLayer 上报；任何异常都静默，不影响游戏 ----
+  function trackEvent(name, params) {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      var p = { event: name };
+      if (params) {
+        Object.keys(params).forEach(function (k) {
+          if (params[k] != null) p[k] = params[k];
+        });
+      }
+      window.dataLayer.push(p);
+    } catch (e) {
+      /* noop */
+    }
+  }
+
+  var sessionStartTs = 0;
+  var sessionGameId = null;
+  var lastResultCount = 0;
+
+  function closeSession(emit) {
+    if (sessionStartTs && sessionGameId) {
+      var dur = Math.max(0, Math.round((Date.now() - sessionStartTs) / 1000));
+      if (emit) trackEvent("play_session", { game_id: sessionGameId, duration_s: dur });
+    }
+    sessionStartTs = 0;
+    sessionGameId = null;
+  }
+
   // ROM 数据源：GitHub 直连 / jsDelivr 镜像 / Gitee（经开放 API 的 base64 接口，
   // 因 Gitee 文件直链无跨域头，浏览器无法直接读取）
   var SOURCES = {
@@ -138,8 +167,10 @@
       var cur = img.src;
       if (cdn && cur.indexOf(cdn) === 0) {
         img.src = raw ? coverURL(id, raw) : placeholder;
+        trackEvent("cover_fallback", { game_id: id, level: raw ? "cdn_to_raw" : "cdn_to_placeholder" });
       } else if (raw && cur.indexOf(raw) === 0) {
         img.src = placeholder;
+        trackEvent("cover_fallback", { game_id: id, level: "raw_to_placeholder" });
       } else {
         img.onerror = null;
       }
@@ -176,18 +207,30 @@
       gl.className = "game-guide";
       gl.href = "guide.html" + pageParams(g.id);
       gl.textContent = window.__t ? window.__t("guide.link") : "Guide";
+      gl.addEventListener("click", function () {
+        trackEvent("guide_click", { game_id: g.id });
+      });
       b.appendChild(play);
       b.appendChild(gl);
       gameListEl.appendChild(b);
     });
+    lastResultCount = visible.length;
     if (countEl) countEl.textContent = visible.length + " / " + games.length;
     injectGameListLD();
   }
 
   if (searchEl) {
+    var searchTimer = null;
     searchEl.addEventListener("input", function () {
       query = searchEl.value;
       renderList();
+      var kw = query.trim();
+      if (searchTimer) clearTimeout(searchTimer);
+      if (!kw) return;
+      // 不上报搜索词明文，仅记录命中数量与词长；400ms 防抖避免每次按键都发事件
+      searchTimer = setTimeout(function () {
+        trackEvent("game_search", { result_count: lastResultCount, query_length: kw.length });
+      }, 400);
     });
   }
 
@@ -299,9 +342,12 @@
     currentGameId = id;
     renderList();
     if (!initBrowser()) return;
+    closeSession(true);
     setStatus(__t("s.loadingGame", { name: titleOf(g) }));
     showProgress(true, 0);
     updateButtons();
+    var t0 = Date.now();
+    var source = getSource();
     try {
       var data = await loadROMData(g, function (pct) {
         if (pct != null) showProgress(true, pct);
@@ -309,6 +355,16 @@
       showProgress(false, 100);
       browser.loadROM(data);
       running = true;
+      sessionStartTs = Date.now();
+      sessionGameId = id;
+      trackEvent("game_load", {
+        game_id: id,
+        game_title: titleOf(g),
+        source: source,
+        status: "success",
+        load_ms: Date.now() - t0,
+        rom_bytes: data && data.byteLength ? data.byteLength : 0,
+      });
       try {
         var u = new URL(window.location.href);
         u.searchParams.set("game", id);
@@ -322,6 +378,13 @@
       console.error(e);
       showProgress(false, 100);
       setStatus(__t("s.loadFail", { msg: e.message }), true);
+      trackEvent("game_load", {
+        game_id: id,
+        game_title: titleOf(g),
+        source: source,
+        status: "fail",
+        load_ms: Date.now() - t0,
+      });
     }
     updateButtons();
   }
@@ -332,10 +395,15 @@
     var reader = new FileReader();
     setStatus(__t("s.readingLocal", { name: file.name }));
     reader.onload = function () {
+      closeSession(true);
       try {
         browser.loadROM(reader.result);
         currentGameId = "__local__";
         running = true;
+        sessionStartTs = Date.now();
+        sessionGameId = "__local__";
+        // 仅计数与上报 ROM 大小，不上报文件名
+        trackEvent("local_rom", { rom_bytes: reader.result && reader.result.byteLength ? reader.result.byteLength : 0 });
         setStatus(__t("s.runningLocal", { name: file.name }));
         renderList();
       } catch (e) {
@@ -355,10 +423,15 @@
     if (running) {
       browser.stop();
       running = false;
+      closeSession(true);
+      trackEvent("toolbar_action", { action: "pause", game_id: currentGameId });
       setStatus(__t("s.paused"));
     } else {
       browser.start();
       running = true;
+      sessionStartTs = Date.now();
+      sessionGameId = currentGameId;
+      trackEvent("toolbar_action", { action: "resume", game_id: currentGameId });
       setStatus(__t("s.resumed"));
     }
     updateButtons();
@@ -366,6 +439,7 @@
 
   btnReset.addEventListener("click", function () {
     if (!browser || !browser.nes) return;
+    trackEvent("toolbar_action", { action: "reset", game_id: currentGameId });
     try {
       browser.nes.reset();
       setStatus(__t("s.resetDone"));
@@ -390,10 +464,12 @@
       /* noop */
     }
     btnMute.textContent = muted ? __t("tb.unmute") : __t("tb.mute");
+    trackEvent("toolbar_action", { action: muted ? "mute" : "unmute", game_id: currentGameId });
   });
 
   btnShot.addEventListener("click", function () {
     if (!browser) return;
+    trackEvent("toolbar_action", { action: "screenshot", game_id: currentGameId });
     try {
       var img = browser.screenshot();
       var a = document.createElement("a");
@@ -407,6 +483,7 @@
 
   btnFullscreen.addEventListener("click", function () {
     var el = screenContainer;
+    trackEvent("toolbar_action", { action: document.fullscreenElement ? "exit_fullscreen" : "fullscreen", game_id: currentGameId });
     try {
       if (document.fullscreenElement) document.exitFullscreen();
       else if (el.requestFullscreen) el.requestFullscreen();
@@ -725,6 +802,7 @@
     btnRemap.addEventListener("click", function () {
       if (!initBrowser()) return;
       var hidden = keymapPanel.hasAttribute("hidden");
+      trackEvent("toolbar_action", { action: hidden ? "remap_open" : "remap_close", game_id: currentGameId });
       if (hidden) {
         keymapPanel.removeAttribute("hidden");
         renderKeymap();
@@ -812,12 +890,18 @@
 
   // 数据源切换时：有运行中的游戏则从新源重载，否则仅刷新列表链接
   window.__onSourceChange = function () {
+    trackEvent("source_switch", { source: getSource() });
     if (currentGameId && currentGameId !== "__local__" && findGame(currentGameId)) {
       loadGame(currentGameId);
     } else {
       renderList();
     }
   };
+
+  // 离开页面前尽力上报本次游玩时长（unload 时 beacon 可能被丢弃，属正常）
+  window.addEventListener("beforeunload", function () {
+    closeSession(true);
+  });
 
   refreshHelp();
   updateButtons();

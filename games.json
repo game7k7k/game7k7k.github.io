@@ -24,14 +24,6 @@
     "desc_en": "Tetris game, ROM bundled with the official jsnes example"
   },
   {
-    "id": "31in1realgame-multicart",
-    "title": "31 In 1 Real Game!",
-    "title_zh": "31 In 1 Real Game!",
-    "file": "31in1realgame-multicart.nes",
-    "desc": "合集卡带：31 款小游戏集合，恶搞致敬山寨多合一卡带。（作者：Mojon Twins）",
-    "desc_en": "Mojon Twins' take on a Chinese multicart: 31 tiny satirical games in one ROM. (by Mojon Twins)"
-  },
-  {
     "id": "3in12ppak",
     "title": "3-in-1 2P Pak",
     "title_zh": "3-in-1 2P Pak",
@@ -54,22 +46,6 @@
     "file": "assimilate.nes",
     "desc": "快节奏动作游戏，另有实体卡带版本。（作者：Nessylum Games）",
     "desc_en": "Action game, also released on a real cartridge. (by Nessylum Games)"
-  },
-  {
-    "id": "babelblox",
-    "title": "Babel Blox",
-    "title_zh": "Babel Blox",
-    "file": "babelblox.nes",
-    "desc": "扮演上帝，打乱巴别塔建造者的语言，益智解谜阻止高塔建成。（作者：SlyDog Studios）",
-    "desc_en": "Puzzle game at the Tower of Babel: scramble the builders' language to stop the tower. (by SlyDog Studios)"
-  },
-  {
-    "id": "blackboxchallenge",
-    "title": "Black Box Challenge",
-    "title_zh": "Black Box Challenge",
-    "file": "blackboxchallenge.nes",
-    "desc": "寻宝冒险：逛完跳蚤市场后，出发收集全部 NES 游戏。（作者：SlyDog Studios）",
-    "desc_en": "Adventure quest to collect every NES game you can find after a flea-market visit. (by SlyDog Studios)"
   },
   {
     "id": "blaster",
@@ -158,14 +134,6 @@
     "file": "fff.nes",
     "desc": "基础赛车游戏，菜单按 Select 可进入双人分屏。（作者：Pubby）",
     "desc_en": "Basic racing game; press Select on the menu for 2-player split screen. (by Pubby)"
-  },
-  {
-    "id": "filthykitchen",
-    "title": "Filthy Kitchen",
-    "title_zh": "Filthy Kitchen",
-    "file": "filthykitchen.nes",
-    "desc": "动作平台：打扫脏乱的厨房，挥拍击打、跳跃移动。（作者：Dustmop）",
-    "desc_en": "Action platformer: clean up the filthy kitchen; B swings the swatter, A jumps. (by Dustmop)"
   },
   {
     "id": "flappybird",

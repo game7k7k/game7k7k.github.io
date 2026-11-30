@@ -441,7 +441,12 @@
     if (!browser || !browser.nes) return;
     trackEvent("toolbar_action", { action: "reset", game_id: currentGameId });
     try {
-      browser.nes.reset();
+      // jsnes 的 reset() 只重建 CPU/PPU/PAPU 和 mapper 实例，不会调用 mapper.loadROM()
+      // 重新初始化 PRG/CHR bank；MMC1 等 mapper 复位后上半区 bank 未映射，CPU 会跑到
+      // 低地址报 invalid opcode。改用 reloadROM() 走完整 loadROM 流程（含 mapper.loadROM
+      // 与镜像设置）；旧版本无该方法时再回退到 reset()。
+      if (typeof browser.nes.reloadROM === "function") browser.nes.reloadROM();
+      else browser.nes.reset();
       setStatus(__t("s.resetDone"));
     } catch (e) {
       setStatus(__t("s.resetFail") + e.message, true);
